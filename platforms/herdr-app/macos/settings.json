@@ -1,11 +1,11 @@
 {
-  "zoom": 1,
+  "zoom": 1.1,
   "sounds": {
     "enabled": true
   },
   "font_size": 12,
+  "font_ligatures": false,
   "ui_font": "TX-02",
   "minimum_contrast": 1,
-  "appearance": "dark",
-  "font": "Comic Code Ligatures"
+  "appearance": "light"
 }

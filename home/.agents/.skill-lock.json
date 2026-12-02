@@ -9,37 +9,19 @@
       "skillPath": "skills/big-pics-little-words/SKILL.md",
       "skillFolderHash": "930d55c5e98f1c6c82a571acc53cd90eb3ea66b3",
       "installedAt": "2026-10-29T07:17:15.457Z",
-      "updatedAt": "2026-10-29T07:17:15.457Z"
-    },
-    "break-it-down": {
-      "source": "loganthorneloe/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/loganthorneloe/skills.git",
-      "ref": "main",
-      "skillPath": "skills/rtg/research/break-it-down/SKILL.md",
-      "skillFolderHash": "51a7438743ec83750fc4618bfc7a3f06db8ee8d3",
-      "installedAt": "2026-11-05T17:20:20.849Z",
-      "updatedAt": "2026-11-05T17:20:20.849Z"
+      "updatedAt": "2026-12-02T05:02:06.175Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "bro": {
       "source": "backnotprop/bro",
       "sourceType": "github",
       "sourceUrl": "https://github.com/backnotprop/bro.git",
       "ref": "main",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5",
       "skillPath": "skills/bro/SKILL.md",
       "skillFolderHash": "19def6229f89686253063fb9d795a6d45a246046",
       "installedAt": "2026-10-29T07:17:20.832Z",
-      "updatedAt": "2026-10-29T07:17:20.832Z"
-    },
-    "chrome-cdp": {
-      "source": "IgorWarzocha/howaboua-pi-stuff",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/IgorWarzocha/howaboua-pi-stuff.git",
-      "ref": "main",
-      "skillPath": "packages/pi-skill-chrome-cdp/skills/chrome-cdp/SKILL.md",
-      "skillFolderHash": "97c5876de2e7d4c1746e39273898e4a55c83d0d7",
-      "installedAt": "2026-07-27T15:26:55.783Z",
-      "updatedAt": "2026-08-28T17:19:31.732Z"
+      "updatedAt": "2026-12-02T05:18:45.822Z"
     },
     "clean-room": {
       "source": "backnotprop/bro",
@@ -49,7 +31,8 @@
       "skillPath": "skills/clean-room/SKILL.md",
       "skillFolderHash": "2982c2c52db3a68fde6b20f63ef24a71f2411312",
       "installedAt": "2026-10-29T07:17:26.846Z",
-      "updatedAt": "2026-10-29T07:17:26.846Z"
+      "updatedAt": "2026-12-02T05:02:06.217Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "create-verification-skill": {
       "source": "cursor/plugins",
@@ -59,7 +42,8 @@
       "skillPath": "pstack/skills/create-verification-skill/SKILL.md",
       "skillFolderHash": "5aa2dae2726d09d219397fbbedc1e9500a239d28",
       "installedAt": "2026-10-15T05:41:06.431Z",
-      "updatedAt": "2026-10-15T05:41:06.431Z"
+      "updatedAt": "2026-12-02T05:02:07.270Z",
+      "commit": "398a4386fc824cb5e5aa538b156fccc93c73857a"
     },
     "facts": {
       "source": "backnotprop/bro",
@@ -69,36 +53,19 @@
       "skillPath": "skills/facts/SKILL.md",
       "skillFolderHash": "506010476ff11a7f91dd30d73bc59f642b5bec76",
       "installedAt": "2026-10-29T07:17:32.911Z",
-      "updatedAt": "2026-10-29T07:17:32.911Z"
-    },
-    "find-evidence": {
-      "source": "loganthorneloe/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/loganthorneloe/skills.git",
-      "ref": "main",
-      "skillPath": "skills/rtg/research/find-evidence/SKILL.md",
-      "skillFolderHash": "86af05e176d5a6ec7b38d8af93bdc17a5d964c96",
-      "installedAt": "2026-11-05T17:20:47.395Z",
-      "updatedAt": "2026-11-05T17:20:47.395Z"
+      "updatedAt": "2026-12-02T05:02:06.259Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "grilling": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "ref": "main",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
       "installedAt": "2026-07-19T04:26:53.469Z",
-      "updatedAt": "2026-11-09T15:18:08.782Z"
-    },
-    "herdr-core": {
-      "source": "herdrdev/herdr-core",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/herdrdev/herdr-core.git",
-      "ref": "master",
-      "skillPath": "skills/herdr-core/SKILL.md",
-      "skillFolderHash": "9691960a86a372aaa06eae674f93192b8e54cfad",
-      "installedAt": "2026-10-30T06:11:39.375Z",
-      "updatedAt": "2026-10-30T06:11:39.375Z"
+      "updatedAt": "2026-12-02T06:51:09.489Z"
     },
     "ladder": {
       "source": "backnotprop/bro",
@@ -108,7 +75,8 @@
       "skillPath": "skills/ladder/SKILL.md",
       "skillFolderHash": "b79c1437a8f5a981e94a14b72601dcd50b575b5c",
       "installedAt": "2026-10-29T07:17:38.688Z",
-      "updatedAt": "2026-10-29T07:17:38.688Z"
+      "updatedAt": "2026-12-02T05:02:06.299Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "maintain-verification-skill": {
       "source": "cursor/plugins",
@@ -118,17 +86,8 @@
       "skillPath": "pstack/skills/maintain-verification-skill/SKILL.md",
       "skillFolderHash": "b6ce4dcdc378492f9acd55a4e56ae111204b4f11",
       "installedAt": "2026-10-15T05:41:17.359Z",
-      "updatedAt": "2026-10-15T05:41:17.359Z"
-    },
-    "preflight": {
-      "source": "ogulcancelik/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ogulcancelik/agent-skills.git",
-      "ref": "main",
-      "skillPath": "skills/preflight/SKILL.md",
-      "skillFolderHash": "fe614fea75fa20e6b2c7879c9a8319fb38fa962f",
-      "installedAt": "2026-07-19T06:46:38.353Z",
-      "updatedAt": "2026-09-25T04:23:04.065Z"
+      "updatedAt": "2026-12-02T05:02:07.471Z",
+      "commit": "398a4386fc824cb5e5aa538b156fccc93c73857a"
     },
     "readback": {
       "source": "backnotprop/bro",
@@ -138,7 +97,8 @@
       "skillPath": "skills/readback/SKILL.md",
       "skillFolderHash": "fc70783c5f47782c162037cec1221020cbc0facc",
       "installedAt": "2026-10-29T07:17:44.806Z",
-      "updatedAt": "2026-10-29T07:17:44.806Z"
+      "updatedAt": "2026-12-02T05:02:06.334Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "recap": {
       "source": "backnotprop/bro",
@@ -148,7 +108,8 @@
       "skillPath": "skills/recap/SKILL.md",
       "skillFolderHash": "8b916f4a6b339fdc3372131a30259c3fce71cfa5",
       "installedAt": "2026-10-29T07:17:51.523Z",
-      "updatedAt": "2026-10-29T07:17:51.523Z"
+      "updatedAt": "2026-12-02T05:02:06.368Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "sharpen": {
       "source": "backnotprop/bro",
@@ -158,7 +119,8 @@
       "skillPath": "skills/sharpen/SKILL.md",
       "skillFolderHash": "f9faf9c86934f6bf74a150d9532d1eb02cf0d412",
       "installedAt": "2026-10-15T05:40:45.800Z",
-      "updatedAt": "2026-10-29T07:25:31.702Z"
+      "updatedAt": "2026-12-02T05:02:06.405Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
     "socratic-tutor": {
       "source": "janestreet/agent_skills",
@@ -168,17 +130,8 @@
       "skillPath": "socratic-tutor/SKILL.md",
       "skillFolderHash": "13f2666c7b404ce5a0a4b93a3613b99e415a48bc",
       "installedAt": "2026-11-09T15:15:22.914Z",
-      "updatedAt": "2026-11-09T15:15:22.914Z"
-    },
-    "source-audit": {
-      "source": "loganthorneloe/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/loganthorneloe/skills.git",
-      "ref": "main",
-      "skillPath": "skills/rtg/research/source-audit/SKILL.md",
-      "skillFolderHash": "744c77c9548a35c0998259b89b6973a7b0d65666",
-      "installedAt": "2026-11-05T17:20:33.939Z",
-      "updatedAt": "2026-11-05T17:20:33.939Z"
+      "updatedAt": "2026-12-02T05:02:07.852Z",
+      "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51"
     },
     "status": {
       "source": "backnotprop/bro",
@@ -188,27 +141,53 @@
       "skillPath": "skills/status/SKILL.md",
       "skillFolderHash": "140a9a58df13666179f4f9bac7ee6b0967b6f2c2",
       "installedAt": "2026-10-29T07:17:57.677Z",
-      "updatedAt": "2026-10-29T07:17:57.677Z"
+      "updatedAt": "2026-12-02T05:02:06.439Z",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5"
     },
-    "unslop": {
-      "source": "cursor/plugins",
+    "one-pager": {
+      "source": "backnotprop/bro",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/cursor/plugins.git",
-      "skillPath": "pstack/skills/unslop/SKILL.md",
-      "skillFolderHash": "4e572dd70e5557f490e3991c52ea58f0dcee8936",
-      "installedAt": "2026-07-23T05:23:53.753Z",
-      "updatedAt": "2026-10-12T07:23:44.932Z"
-    },
-    "voice": {
-      "source": "loganthorneloe/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/loganthorneloe/skills.git",
+      "sourceUrl": "https://github.com/backnotprop/bro.git",
       "ref": "main",
-      "skillPath": "skills/rtg/research/voice/SKILL.md",
-      "skillFolderHash": "1782c7550db5b7c5d69d042860f90f1186bca17d",
-      "installedAt": "2026-11-05T17:21:02.498Z",
-      "updatedAt": "2026-11-05T17:21:02.498Z"
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5",
+      "skillPath": "skills/one-pager/SKILL.md",
+      "skillFolderHash": "854056c5b5500454c47f17c560d61fcbd280763e",
+      "installedAt": "2026-12-02T05:18:38.883Z",
+      "updatedAt": "2026-12-02T05:18:38.883Z"
+    },
+    "regret-minimization": {
+      "source": "backnotprop/bro",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/backnotprop/bro.git",
+      "ref": "main",
+      "commit": "08f40b4ba959d11ce7dcddd13aa2a6ab720be3a5",
+      "skillPath": "skills/regret-minimization/SKILL.md",
+      "skillFolderHash": "e3438ca90a237241588e43cdc870ffc399634184",
+      "installedAt": "2026-12-02T05:18:41.103Z",
+      "updatedAt": "2026-12-02T05:18:41.103Z"
+    },
+    "write-discoverable-code": {
+      "source": "modem-dev/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/modem-dev/skills.git",
+      "commit": "edcdedb38a545f67c065f4084b3627517f0d79cf",
+      "skillPath": "write-discoverable-code/SKILL.md",
+      "skillFolderHash": "209109d21718bff6da3ebd65dfee8de582ced0ab",
+      "installedAt": "2026-12-02T06:49:19.669Z",
+      "updatedAt": "2026-12-02T06:49:19.669Z"
+    },
+    "show-me": {
+      "source": "humanlayer/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/humanlayer/skills.git",
+      "ref": "main",
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
+      "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
+      "installedAt": "2026-12-02T06:50:37.916Z",
+      "updatedAt": "2026-12-02T06:50:37.916Z"
     }
   },
   "dismissed": {}
 }
+

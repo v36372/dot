@@ -21,4 +21,5 @@ brew "tmux"
 brew "tree-sitter-cli"
 brew "zoxide"
 
+cask "font-comic-mono"
 cask "ghostty"

@@ -121,15 +121,20 @@ rex config check && rex config reload
 ```
 
 Press `Ctrl+S` and then `/` to split right, `Enter` to split down, or `?`
-to open the action palette. `Ctrl+H/J/K/L` focus panes without the prefix;
-at the edge the key goes to the terminal. `Ctrl+S` then `Shift+R` enters resize
-mode (`Esc` or `Enter` exits). `Ctrl+S` twice sends the chord to the terminal.
+to open the action palette. `Ctrl+H/J/K/L` move between Rex panes and Neovim
+splits (in Neovim's Normal mode). In a shell they still reach the terminal if
+there is no pane in that direction. In Neovim inside Rex, use `]d` for the next
+diagnostic.
+`Ctrl+S` then `Shift+R` enters resize mode (`Esc` or `Enter` exits).
+`Ctrl+S` twice sends the chord to the terminal.
 `Cmd+N` creates a new Rex session; `Cmd+Shift+N` opens a new macOS window.
 Edit `home/.config/rex/v36372/` in this repo, then run the check and reload again.
 
-Optional macOS settings: turn on **Show key sequence hints** under **Settings →
-Terminal → Keyboard**. To use the upstream palette, go to **Settings → Themes →
-Import Theme** and pick `~/.config/rex/themes/catppuccin-macchiato`.
+On macOS, the Rex component applies `home/.config/rex/macos-defaults.conf`
+during `dot init` and `dot update`. Relaunch the app to see the changes.
+Comic Mono is installed via `packages/bundle` (or `brew install --cask font-comic-mono`).
+The selected color theme is left alone; the upstream Catppuccin Macchiato
+palette is still available under `~/.config/rex/themes/` for manual import.
 
 ## Agent skills
 

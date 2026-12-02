@@ -30,6 +30,8 @@ vim.pack.add({
 	-- Util
 	{ src = gh("stevearc/oil.nvim") },
 	{ src = gh("zbirenbaum/copilot.lua") },
+	{ src = gh("smart-splits-nvim/smart-splits.nvim"), version = vim.version.range("^3.0.0") },
+	{ src = gh("rawnly/smart-splits-backend-rex") },
 })
 
 if #vim.api.nvim_get_runtime_file("lua/v36372/plugins/local.lua", false) > 0 then
@@ -42,3 +44,4 @@ require("v36372.plugins.editor")
 require("v36372.plugins.lsp")
 require("v36372.plugins.util")
 require("v36372.plugins.keymaps")
+require("v36372.plugins.smart_splits")

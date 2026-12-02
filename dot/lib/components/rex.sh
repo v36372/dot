@@ -23,6 +23,9 @@ component_rex_install() {
         __update_rex_app || return 1
     fi
     local status=0
+    if [[ "$DOT_OS" == "darwin" ]]; then
+        __try "Rex macOS preferences" __apply_rex_macos_defaults || status=1
+    fi
     __try "Rex config reload" __reload_rex_config || status=1
     __try "Rex terminfo setup" __setup_rex_terminfo || status=1
     return "$status"
@@ -36,6 +39,7 @@ component_rex_update() {
         __try "Rex config reload" __reload_rex_config || status=1
         return "$status"
     fi
+    __try "Rex macOS preferences" __apply_rex_macos_defaults || status=1
     __try "Rex update" __update_rex_app || status=1
     __try "Rex config reload" __reload_rex_config || status=1
     return "$status"
@@ -170,6 +174,25 @@ __update_rex_app() {
         __print_error "Failed to install Rex"
         return 1
     fi
+}
+
+# Only manages the listed workspace preferences; leaves themes and other app settings alone.
+__apply_rex_macos_defaults() {
+    local key type value
+    local file="${HOME_DIR}/.config/rex/macos-defaults.conf"
+    while read -r key type value || [[ -n "$key" ]]; do
+        case "$key" in
+            ''|\#*) continue ;;
+            Workspace.*) ;;
+            *) __print_error "Unexpected Rex preference: $key"; return 1 ;;
+        esac
+        case "$type" in
+            string|int|float|bool) ;;
+            *) __print_error "Unexpected type for Rex preference $key: $type"; return 1 ;;
+        esac
+        defaults write com.superlogical.rex "$key" "-$type" "$value" || return 1
+    done < "$file" || return 1
+    __print_info "Relaunch Rex for macOS preference changes to take effect"
 }
 
 # Validate the stowed config and, when a server is running, reload it.

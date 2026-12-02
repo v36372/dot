@@ -46,12 +46,5 @@ rex.bind(prefix .. "shift+r", "client.mode.enter", { name = "resize" })
 
 for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
 	rex.bind(prefix .. key, "pane.focus", { direction = direction })
-	rex.bind("ctrl+" .. key, function()
-		-- Leave shell/editor shortcuts alone when there is no pane that way.
-		local before = rex.session.view({})
-		if not before then return false end
-		local after = rex.session.focus_direction({ direction = direction, wrap = false })
-		return after ~= nil and after.revision ~= before.revision
-	end)
 	rex.bind(prefix .. "shift+" .. key, "pane.move", { direction = direction })
 end

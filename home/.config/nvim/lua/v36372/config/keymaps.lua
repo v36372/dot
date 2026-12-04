@@ -47,8 +47,9 @@ keymap.set("n", "sl", "<C-w>l")
 
 -- Toggle inlay hints
 keymap.set("n", "<leader>i", function()
-	-- require("v36372.lsp").toggleInlayHints()
-end)
+	local filter = { bufnr = 0 }
+	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled(filter), filter)
+end, { desc = "Toggle inlay hints for current buffer" })
 
 -- Yank current file path
 keymap.set("n", "<leader>yf", function()

@@ -10,6 +10,8 @@ require("mason-tool-installer").setup({
 		"shfmt",
 		"stylua",
 		"eslint-lsp",
+		"css-lsp",
+		"glsl_analyzer",
 		"oxlint",
 		"oxfmt",
 		"tailwindcss-language-server",

@@ -55,7 +55,7 @@ require("blink.cmp").setup({
 
 	keymap = {
 		preset = "enter",
-		["c-y"] = { "select_and_accept" },
+		["<C-y>"] = { "select_and_accept", "fallback" },
 	},
 
 	appearance = {
@@ -106,7 +106,7 @@ require("conform").setup({
 		yaml = oxfmtFormatter,
 		less = oxfmtFormatter,
 		scss = oxfmtFormatter,
-		["markdown.mdx"] = oxfmtFormatter,
+		mdx = oxfmtFormatter,
 		lua = { "stylua" },
 		sh = { "shfmt" },
 		fish = { "fish_indent" },
@@ -125,7 +125,6 @@ require("conform").setup({
 		end
 		return {
 			timeout_ms = 500,
-			lsp_fallback = true,
 		}
 	end,
 })

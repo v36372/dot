@@ -40,3 +40,7 @@ end
 
 set -gx PATH "/Users/tin.nguyen/.local/bin" $PATH
 set -gx PATH "/Users/v36372/.local/bin" $PATH
+
+# >>> grok installer >>>
+fish_add_path $HOME/.grok/bin
+# <<< grok installer <<<

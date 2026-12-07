@@ -186,6 +186,16 @@
       "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
       "installedAt": "2026-12-02T06:50:37.916Z",
       "updatedAt": "2026-12-02T06:50:37.916Z"
+    },
+    "rex": {
+      "source": "dmmulroy/.dotfiles",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dmmulroy/.dotfiles.git",
+      "commit": "84547d8a5d76978e40787cc6ffdf57697f1146bc",
+      "skillPath": "home/.agents/skills/rex/SKILL.md",
+      "skillFolderHash": "87d834a1ff4d5968af19e180de4134982025b8ee",
+      "installedAt": "2026-12-07T08:03:34.862Z",
+      "updatedAt": "2026-12-07T08:03:34.862Z"
     }
   },
   "dismissed": {}

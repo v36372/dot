@@ -8,6 +8,7 @@ Personal Linux (Omarchy) env via GNU Stow. Fish + Neovim + Tmux + Herdr + Ghostt
 .dotfiles/
 ├── dot/bin/dot             # CLI: init/update/doctor/stow
 ├── home/.agents/           # Skill lock (installed files stay outside the repo)
+├── home/.omp/agent/        # omp config.yml (runtime DBs/secrets/mcp.json stay outside the repo)
 ├── home/.config/
 │   ├── nvim/               # Editor (see nvim AGENTS)
 │   ├── fish/               # Shell (see fish/AGENTS.md)
@@ -15,6 +16,7 @@ Personal Linux (Omarchy) env via GNU Stow. Fish + Neovim + Tmux + Herdr + Ghostt
 │   ├── ghostty/            # command = fish; shaders/
 │   ├── herdr/              # Prefix C-;, default_shell fish
 │   ├── rex/                # Prefix C-s, Lua config
+│   ├── tern/               # Tern terminal settings.json (Linux XDG path)
 │   ├── mpv/
 │   ├── git/
 │   └── starship.toml
@@ -36,6 +38,8 @@ Personal Linux (Omarchy) env via GNU Stow. Fish + Neovim + Tmux + Herdr + Ghostt
 | Tmux | `home/.config/tmux/tmux.conf` |
 | Herdr | `home/.config/herdr/config.toml` |
 | Rex keymap | `home/.config/rex/v36372/keymaps.lua` |
+|Tern|`home/.config/tern/settings.json`|
+|omp|`home/.omp/agent/config.yml`|
 | Herdr float popup plugin | `packages/herdr-toggle-popup/` |
 | Herdr companion overlay | `packages/herdr-companion/` |
 | Ghostty | `home/.config/ghostty/config`, `home/.config/ghostty/shaders/` |
@@ -56,7 +60,7 @@ Personal Linux (Omarchy) env via GNU Stow. Fish + Neovim + Tmux + Herdr + Ghostt
 - Add shared skills under `~/.pi/agent/skills`; use `dot add-skill`
 - Re-adding neo-tree / oil as primary explorer without asking
 - Hardcoding machine-specific absolute paths under `/Users/...` or old macOS paths
-- Committing herdr logs/sockets or mpv memo history
+- Committing herdr logs/sockets, mpv memo history, Tern state/host keys, or omp DBs/secrets/`mcp.json`
 
 ## COMMANDS
 

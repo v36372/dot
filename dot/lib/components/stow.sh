@@ -5,7 +5,7 @@ __define_component stow all required "Stow dotfiles"
 # in ~ so stow links the entries inside them; on a fresh machine stow would
 # otherwise link the whole directory (~/.config -> repo) and every app's config
 # would land in this repo.
-STOW_SHARED_DIRECTORIES=(.config .config/herdr .config/rex .local .local/bin .agents .agents/skills .pi .pi/agent)
+STOW_SHARED_DIRECTORIES=(.config .config/herdr .config/rex .config/tern .local .local/bin .agents .agents/skills .pi .pi/agent .omp .omp/agent)
 
 __run_stow() {
     stow -d "$DOTFILES_DIR" -t "$HOME" --ignore='^\.agents/README\.md$' "$@" home

@@ -11,6 +11,7 @@ setup() {
     mkdir -p "${HOME_DIR}/.config/app" "${HOME_DIR}/.plannotator"
     echo "setting" > "${HOME_DIR}/.config/app/config"
     echo "{}" > "${HOME_DIR}/.plannotator/state.json"
+    DEFAULT_STOW_SHARED_DIRECTORIES=("${STOW_SHARED_DIRECTORIES[@]}")
     STOW_SHARED_DIRECTORIES=(.config)
 }
 
@@ -48,3 +49,26 @@ teardown() {
     [ -L "${HOME}/.config/app" ] || [ -L "${HOME}/.config/app/config" ]
     [ "$(cat "${HOME}"/.dot-backup/*/.config/app/config)" = "mine" ]
 }
+
+@test "tern and omp directories stay real across stow and restow while linking config files" {
+    STOW_SHARED_DIRECTORIES=("${DEFAULT_STOW_SHARED_DIRECTORIES[@]}")
+    mkdir -p "${HOME_DIR}/.config/tern" "${HOME_DIR}/.omp/agent"
+    echo '{"theme":"Dark"}' > "${HOME_DIR}/.config/tern/settings.json"
+    echo 'symbolPreset: nerd' > "${HOME_DIR}/.omp/agent/config.yml"
+
+    run __stow_dotfiles
+    [ "$status" -eq 0 ]
+    run __stow_dotfiles
+    [ "$status" -eq 0 ]
+
+    [ -d "${HOME}/.config/tern" ] && [ ! -L "${HOME}/.config/tern" ]
+    [ -L "${HOME}/.config/tern/settings.json" ]
+    __path_is_stowed .config/tern/settings.json
+
+    [ -d "${HOME}/.omp" ] && [ ! -L "${HOME}/.omp" ]
+    [ -d "${HOME}/.omp/agent" ] && [ ! -L "${HOME}/.omp/agent" ]
+    [ -L "${HOME}/.omp/agent/config.yml" ]
+    __path_is_stowed .omp/agent/config.yml
+    __shared_stow_directories_are_real
+}
+

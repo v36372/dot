@@ -23,6 +23,12 @@ home/.config/herdr/release-notes.json
 home/.config/herdr/plugins.json
 home/.config/herdr/plugins/
 home/.config/mpv/memo-history.log
+home/.config/tern/*
+!home/.config/tern/settings.json
+home/.omp/*
+!home/.omp/agent/
+home/.omp/agent/*
+!home/.omp/agent/config.yml
 
 # Python / node junk
 __pycache__/

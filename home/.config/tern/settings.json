@@ -1,0 +1,55 @@
+{
+  "theme": "Dark",
+  "theme_dark": "midnight",
+  "copy_on_select": true,
+  "cursor": {
+    "shape": "soft",
+    "smooth_blink": true,
+    "glide": 40
+  },
+  "crt_power_off": true,
+  "link_click": "Command",
+  "link_target": "Browser",
+  "github_links": false,
+  "layout": "Studio",
+  "ui_font_size": 13,
+  "font_family": "Comic Code Ligatures",
+  "font_family_bold": "Comic Code Ligatures",
+  "font_family_italic": "Comic Code Ligatures",
+  "font_family_bold_italic": "Comic Code Ligatures",
+  "font_weight": 200,
+  "padding_x": 6,
+  "padding_y": 6,
+  "ui_font": "TX-02",
+  "code_font": "TX02 Nerd Font Mono Plus Font Awesome Plus Octicons Plus Power Symbols Plus Codicons Plus Pomicons Plus Font Logos Plus Material Design Icons Plus Weather Icons",
+  "global_tab_numbers": true,
+  "opacity": 75,
+  "pane_opacity": 35,
+  "blur": 16,
+  "glass_frost": 85,
+  "density": "Islands",
+  "pane_gap": 0,
+  "edge_gap": 2,
+  "surface_fold_finished": true,
+  "surface_fold_thinking": true,
+  "keep_composer_open": true,
+  "surface_chat": "Spine",
+  "chat_width": "Full",
+  "welcome_intro": "DotMatrix",
+  "prompt_style": "tern",
+  "prompt_parts": {
+    "shape": "square",
+    "frame": "square",
+    "line_end": true,
+    "gap": "line"
+  },
+  "crash_reports": false,
+  "carly": {
+    "voice_on_open": true
+  },
+  "agents": {
+    "auto_acp": true,
+    "notify_turn_finished": true,
+    "dock_badge": true
+  }
+}

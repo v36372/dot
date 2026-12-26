@@ -1,0 +1,41 @@
+modelRoles:
+  slow: github-copilot/gemini-3.5-flash
+  smol: vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214
+  web: web/brave
+  judge: stencil/openai/gpt-6.3-astra:max
+  default: stencil/google/gemini-4-neon:xhigh
+symbolPreset: nerd
+theme:
+  dark: dark-abyss
+setupVersion: 3
+composer:
+  shape: rule
+  tokenRate: true
+  providerIcon: true
+  bar:
+    - path
+    - cost
+    - usage
+    - time_spent
+modelPresets:
+  neon:
+    modelRoles:
+      slow: github-copilot/gemini-3.5-flash
+      default: stencil/google/gemini-4-neon:xhigh
+    defaultThinkingLevel: high
+  ds:
+    modelRoles:
+      slow: github-copilot/gemini-3.5-flash
+      default: stencil/google/gemini-4-neon:xhigh
+      smol: vercel-ai-gateway/deepseek/deepseek-v4.1-flash-1214
+      web: web/brave
+      judge: openai-codex/gpt-6.3-astra:high
+    defaultThinkingLevel: high
+dev:
+  autoqaConsent: denied
+statusLine:
+  preset: minimal
+  separator: ascii
+disassembler:
+  backend: binja
+hideThinkingBlock: true

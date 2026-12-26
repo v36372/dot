@@ -15,6 +15,8 @@ The [`dot` CLI](dot/README.md) is forked from [dmmulroy/.dotfiles at `c3a895aa`]
 | Herdr | `home/.config/herdr` | Workspace/tab/pane manager (fish shell) |
 | Herdr app | `platforms/herdr-app` | Per-OS desktop app keys and settings |
 | Rex | `home/.config/rex` | `Ctrl+S` prefix, tabs and pane controls |
+| Tern | `home/.config/tern/settings.json` | Linux XDG config (`~/.config/tern/settings.json`) |
+| omp | `home/.omp/agent/config.yml` | Model roles, presets, theme, composer, status line (no `mcp.json`/DBs) |
 | Herdr float popup | `packages/herdr-toggle-popup` | Local plugin: persistent 80% float (`ctrl+n`) |
 | Herdr companion | `packages/herdr-companion` | Local plugin: cursor-following agent status pill (`prefix+shift+c`) |
 | MPV | `home/.config/mpv` | Full player setup (uosc, scripts, shaders) |
@@ -75,12 +77,14 @@ No neo-tree. File browsing is **Snacks explorer**. Fuzzy finding is **Telescope*
 ├── dot/bin/dot         # component-based bootstrap CLI
 ├── home/               # stowed into ~
 │   ├── .agents/        # skill lock
+│   ├── .omp/           # omp agent config.yml
 │   ├── .config/
 │   │   ├── nvim/
 │   │   ├── ghostty/
 │   │   ├── tmux/
 │   │   ├── herdr/
 │   │   ├── rex/
+│   │   ├── tern/
 │   │   ├── mpv/
 │   │   ├── git/
 │   │   └── starship.toml

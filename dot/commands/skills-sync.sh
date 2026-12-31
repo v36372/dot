@@ -6,6 +6,7 @@ cmd_skills_sync() {
     __require_no_args skills-sync "$@" || return 1
     __acquire_run_lock && __require_skills_home || return 1
     __run_skills update --global --yes || return 1
+    __restore_missing_skills || return 1
     node -e '
         const { existsSync } = require("node:fs");
         const lock = require(process.argv[1]);

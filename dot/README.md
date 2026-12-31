@@ -108,6 +108,7 @@ A plain package from Homebrew/apt/pacman is not a component: `dot package add <n
 
 `dot stow` links `home/.agents/.skill-lock.json`. `dot skills-sync` uses the
 lock to restore and update skills in `~/.agents/skills/`, outside the repo.
+Missing shared skills are restored even if another agent has its own copy.
 Use `dot add-skill` and `dot remove-skill` to change the tracked list.
 
 ## Helpers worth knowing

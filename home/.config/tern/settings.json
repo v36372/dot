@@ -8,8 +8,6 @@
     { "id": "spacer" },
     { "id": "lines" },
     { "id": "size" },
-    { "id": "powerline/music" },
-    { "id": "powerline/kube" },
     { "id": "powerline/cpu" },
     { "id": "powerline/date" },
     { "id": "powerline/clock" },

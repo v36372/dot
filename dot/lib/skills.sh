@@ -18,3 +18,29 @@ __run_skills() (
     unset XDG_STATE_HOME
     DISABLE_TELEMETRY=1 npx --yes skills@1.9.0 "$@"
 )
+
+# Restore missing shared skills even when another agent has its own copy.
+__restore_missing_skills() {
+    local missing_skills skill_name skill_source
+    missing_skills="$(node -e '
+        const { existsSync } = require("node:fs");
+        const lock = require(process.argv[1]);
+        for (const [name, entry] of Object.entries(lock.skills)) {
+            if (existsSync(`${process.env.HOME}/.agents/skills/${name}/SKILL.md`)) continue;
+            let source = entry.sourceUrl || entry.source;
+            if (entry.sourceType === "github" && entry.skillPath) {
+                const folder = entry.skillPath.replace(/\/?SKILL\.md$/, "");
+                source = folder ? `${entry.source}/${folder}` : entry.source;
+            }
+            if (!source) throw new Error(`Cannot restore skill without a source: ${name}`);
+            if (entry.ref) source += `#${entry.ref}`;
+            console.log([name, source].join("\t"));
+        }
+    ' "${HOME_DIR}/.agents/.skill-lock.json")" || return 1
+    [[ -n "$missing_skills" ]] || return 0
+
+    while IFS=$'\t' read -r skill_name skill_source; do
+        __print_info "Restoring missing skill: ${skill_name}"
+        __run_skills add "$skill_source" --skill "$skill_name" --global --agent pi --yes || return 1
+    done <<< "$missing_skills"
+}

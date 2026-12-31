@@ -1,6 +1,20 @@
 {
   "theme": "Dark",
-  "theme_dark": "midnight",
+  "theme_dark": "slateline",
+  "widgets": [
+    { "id": "cwd" },
+    { "id": "git" },
+    { "id": "run" },
+    { "id": "spacer" },
+    { "id": "lines" },
+    { "id": "size" },
+    { "id": "powerline/music" },
+    { "id": "powerline/kube" },
+    { "id": "powerline/cpu" },
+    { "id": "powerline/date" },
+    { "id": "powerline/clock" },
+    { "id": "powerline/host" }
+  ],
   "copy_on_select": true,
   "cursor": {
     "shape": "soft",

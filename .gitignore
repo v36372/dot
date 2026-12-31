@@ -25,6 +25,13 @@ home/.config/herdr/plugins/
 home/.config/mpv/memo-history.log
 home/.config/tern/*
 !home/.config/tern/settings.json
+!home/.config/tern/plugins/
+!home/.config/tern/themes/
+home/.config/tern/plugins/*
+home/.config/tern/themes/*
+!home/.config/tern/plugins/slateline
+!home/.config/tern/plugins/powerline
+!home/.config/tern/themes/slateline.json
 home/.omp/*
 !home/.omp/agent/
 home/.omp/agent/*

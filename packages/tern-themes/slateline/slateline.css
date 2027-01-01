@@ -162,6 +162,9 @@ html.tn-themed[data-theme='dark'] #sidebar .tn-vt-find:focus-within {
 }
 html.tn-themed[data-theme='dark'] #sidebar .tn-vt-q {
     background: transparent;
+    /* The filter row already draws the ring, including its focus state. */
+    border-radius: 0;
+    box-shadow: none;
 }
 
 html.tn-themed[data-theme='dark'] #tabbar :is(.tb-row, .tn-session-tab, .tn-peers) {
@@ -200,6 +203,11 @@ html.tn-themed[data-theme='dark'] #panel {
 
 html.tn-themed[data-theme='dark'] .tn-stage > .tn-pane {
     padding: 3px;
+}
+/* Islands draws a rounded card behind Slateline's square ::after frame. */
+html.tn-themed[data-theme='dark'] .tn-stage > .tn-pane:not(.pip, .glimpse) {
+    --tn-card-r: 0px;
+    --tn-card-edge: none;
 }
 html.tn-themed[data-theme='dark'] .tn-stage > .tn-pane::after {
     content: '';
@@ -414,13 +422,24 @@ html.tn-themed[data-theme='dark'] .sf-chat-reader .sf-section-head {
  * The sidebar becomes a grid: tabs fill the top, any banner (update, restart) spans a row,
  * and the filter and the bell sit side by side on the last row.
  */
+html.tn-themed[data-theme='dark'].tabs-v {
+    /* Keep square controls clear of the rounded window corners. */
+    --sl-footer-inset: 5px;
+}
+html.tn-themed[data-theme='dark'].tabs-v.tn-widgets {
+    /* Tern already centers the widget row in a strip taller by --tn-inset. */
+    --tn-wg-lift: max(0px, calc(var(--sl-footer-inset) * var(--tn-zoom, 1) - var(--tn-inset, 0px) / 2));
+}
+html.tn-themed[data-theme='dark'].tabs-v #widgetbar {
+    padding-right: var(--sl-footer-inset);
+}
 html.tn-themed[data-theme='dark'].tabs-v #sidebar {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: minmax(0, 1fr) auto auto;
     column-gap: 6px;
     row-gap: 6px;
-    padding-bottom: 0;
+    padding-bottom: var(--sl-footer-inset);
 }
 html.tn-themed[data-theme='dark'].tabs-v #sidebar > * {
     grid-column: 1 / -1;
